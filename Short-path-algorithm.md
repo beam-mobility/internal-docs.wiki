@@ -59,6 +59,9 @@ Code adapted from wikipedia.
 
 This algorithm's complexity depends on the density of the links between nodes, so it is more optimal than FLOYD-WARSHALL in almost all the cases.
 
+## [RAPTOR](https://www.microsoft.com/en-us/research/wp-content/uploads/2012/01/raptor_alenex.pdf)
+WIP
+
 # CASE STUDY
 ## Requirements
 * No-directional graph representing all the data from the GTFS transport company data:
