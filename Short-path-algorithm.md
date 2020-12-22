@@ -78,3 +78,6 @@ This algorithm's complexity depends on the density of the links between nodes, s
 # RESOURCES
 [Wikipedia definition](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
 [Ideas for Optimisation](https://yusef.es/blog/2013/09/optimizacion-del-algoritmo-del-camino-mas-corto-entre-todos-los-nodos-de-un-grafo-no-dirigido/)
+
+# REFERENCES
+[opentriplanner](http://docs.opentripplanner.org/en/latest/)
