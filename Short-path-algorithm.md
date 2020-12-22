@@ -18,7 +18,7 @@ So we can use a different approach to get more optimal solution.
 ## [DIJKSTRA](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
 The Dijkstra's algorithm, taking one node s, determine the shortest path from this node to the rest of nodes of the graph. To calculate the shortest path between all of the nodes of the graph we need just to repeat the process for each of them:
 
-`
+<pre><code>
 for each vertex s in Graph:
       for each vertex v in Graph:                 // Initializations
           dist[s][v]  := infinity;                // Unknown distance from s to v
@@ -45,7 +45,9 @@ for each vertex s in Graph:
           end for
       end while
 end for
-`
+
+</code></pre>
+
 
 Code adapted from wikipedia.
 
