@@ -51,6 +51,10 @@ Code adapted from wikipedia.
 
 ![dijistra problem gif](https://upload.wikimedia.org/wikipedia/commons/5/57/Dijkstra_Animation.gif)
 
+![algorithm complexity](https://wikimedia.org/api/rest_v1/media/math/render/svg/e22162be85d06b346f3b7f7aad9746da0c1019c9)
+
+(where |V| is the number of nodes and |E| is the number of edges)
+
 This algorithm's complexity depends on the density of the links between nodes, so it is more optimal than FLOYD-WARSHALL in almost all the cases.
 
 # CASE STUDY
